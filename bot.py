@@ -212,7 +212,10 @@ STOP_WORDS = [
     "elektro-mechanika", "elektryka", "elektronik", "BERLINIE", "włoskim", "telekomunikacyjnych",
     "nieruchomości", "Ambasador", "Ambasadorka", "Ambasador/Ambasadorka", "francuskim", "B2B",
     "Maszyn Budowlanych", "Reumatolog", "Oprogramowania", "Oprogramowanie", "Lider", "Liderka", 
-    "Zdalna", "Zdalnie", "Telekomunikacyjne", "Mechanik", "wentylacji", "Fizioterapeuta", "Elektryk", "Elektryczka", "Hungarian"
+    "Zdalna", "Zdalnie", "Telekomunikacyjne", "Mechanik", "wentylacji", "Fizioterapeuta", "Elektryk", "Elektryczka",
+    "Geodezji", "Prawnych", "Prawnych", "Cybersecurity",
+    "cybersecurity", "Staż", "Stażysta", "Pedagog", "Szwajcarii", "Zagranicznego",
+    "Medycznej", "Zdalny", "Niderlandzkim", "Kategoria D", "Fizyk", "Laboratorium", "Rachunkowości", "Klinicznych", "Spanish", "Hungarian"
 ]
 
 # Короткие слова, которые нельзя искать как подстроку (иначе "it" совпадёт с половиной заголовков).
