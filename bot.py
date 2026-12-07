@@ -756,7 +756,7 @@ def get_all_job_umowas(raw_umowa):
         found.append("b2b")
     if "dzieło" in u or "dzielo" in u or "uod" in u:
         found.append("umowa_o_dzielo")
-    if "staż" in u or "staz" in u or "praktyк" in u or "praktyki" in u or "internship" in u:
+    if "staż" in u or "staz" in u or "praktyk" in u or "praktyki" in u or "internship" in u:
         found.append("staz")
     return found
 
@@ -798,6 +798,20 @@ def job_matches_filter(job, user_filter):
             return False
 
     return True
+
+
+# ==================== B2B / STAŻ — НЕ В КАНАЛЫ КРУПНЫХ ГОРОДОВ ====================
+# В каналы этих городов не уходят вакансии, у которых в типе договора есть B2B или Staż/praktyki.
+# Слаги — как в get_city_slug(). Bydgoszcz действует и на @robota_bydgoszcz, и на ветку "Bydgoszcz (ua)".
+NO_B2B_STAZ_CITY_SLUGS = {"krakow", "lodz", "gdansk", "wroclaw", "szczecin", "katowice", "bydgoszcz"}
+CHANNEL_BLOCKED_UMOWY = {"b2b", "staz"}
+
+
+def is_blocked_umowa_for_channel(job, city) -> bool:
+    """True, если город канала в NO_B2B_STAZ_CITY_SLUGS и у вакансии договор B2B или Staż."""
+    if get_city_slug(city) not in NO_B2B_STAZ_CITY_SLUGS:
+        return False
+    return any(u in CHANNEL_BLOCKED_UMOWY for u in get_all_job_umowas(job.get("umowa")))
 
 
 def is_delivery_job(job):
@@ -2211,6 +2225,9 @@ async def post_jobs_to_channels():
                 if is_invalid_olx_url(job.get("url")) or is_delivery_job(job):
                     continue
                 if not CHANNELS_ALLOW_VIP_SOURCES and is_vip_source(job.get("source")):
+                    continue
+                # B2B и Staż не постим в каналы крупных городов
+                if is_blocked_umowa_for_channel(job, config.get("city", city)):
                     continue
                 new_jobs.append(job)
 
