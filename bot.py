@@ -335,7 +335,7 @@ CHANNELS_MAPPING = {
     "Toruń": {"tag": "robota_Torun", "id": -1004446519984, "limit": 7},                          # @robota_Torun
     "Zielona Góra": {"tag": "robota_zielona_gora", "id": -1003953807151, "limit": 7},                          # @robota_zielona_gora
     "Bydgoszcz": {"tag": "robota_bydgoszcz", "id": -1004457394908, "limit": 7},                          # @robota_bydgoszcz
-    "Olsztyn": {"tag": "robota_olsztyn", "id": -1003909884722, "limit": 7},                          # @robota_olsztyn
+    "Poznań": {"tag": "Poznan_Rabota", "id": -1003909884722, "limit": 7},                          # @Poznan_Rabota
     # Познань (по просьбе админа): до 8 вакансий за пост, не чаще раза в 2.5 ч,
     # только с 09:00 до 21:00 по Варшаве, без звука
     "Poznań": {"id": -1001716517416, "limit": 8, "thread_id": 81854,
