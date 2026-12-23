@@ -192,6 +192,16 @@ STOP_WORDS = [
     # --- ТОЧНЫЙ ВЫСОКИЙ ГРЕЙД (С ТАРШИЕ / ГЛАВНЫЕ ДОЛЖНОСТИ) ---
     "starszy specjalista", "starsza specjalistka", "główny", "główna", "senior", "lead",
 
+    "BEZ CV", "Medyczny", "Danish", "Serbian", "Danii", "hydraulicznych",
+    "DevOps", "Public Relations", "Informatycznego", "Specjalista Podatków", "Programmer", "Czech",
+    "Romanian", "elektroenergetyczna", "Geolog", "Analityk", "MIĘDZYNARODOWĘ", "BEZ CV|",
+    "Szwajcarii", "Szwajcaria", "Laboratoryjnej", "Склад", "Складу", "Elektrotechnika", "Backoffice", "Analyst", "fizjoterapeuty",
+    "współpracy", "Protetyk", "obsługi budynku", "Norwegii", "Międzynarodowy", "ochrony środowiska", "HISZPAŃSKI", "hiszpański",
+    "Controllingu Finansowego", "Międzynarodowych", "Kolejowego", "Elektroradiolog", "naukowe", "Wodno-kanalizacyjnych", "Komunikacji",
+    "PR", "Medical", "Ekspert", "Doktoranckich", "Budowlano-Technicznym", "Fizjologii", "radiokomunikacyjnych", "Administrative",
+    "hydraulicznych", "suwnica", "suwnicy", "konstrukcji stalowych", "PaPM",
+    "SAP", "Lotniczego", "Francji", "Grafik DTP", "складах", "виробництво", "виробництві", "egzekucji", "Egzekucji", "certyfikacji",
+
     # --- УЗКИЕ ЯЗЫКОВЫЕ ПРЕПОДАВАТЕЛИ (Английский разрешён!) ---
     "niemieckiego", "francuskiego", "hiszpańskiego", "włoskiego", 
     "norweskiego", "duńskiego", "szwedzkiego", "Farmakologia", "Farmakologii",
