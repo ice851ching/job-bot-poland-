@@ -348,7 +348,7 @@ CHANNELS_MAPPING = {
     "Poznań": {"tag": "Poznan_Rabota", "id": -1003909884722, "limit": 7},                          # @Poznan_Rabota
     # Познань (по просьбе админа): до 8 вакансий за пост, не чаще раза в 2.5 ч,
     # только с 09:00 до 21:00 по Варшаве, без звука
-    "Poznań": {"id": -1001716517416, "limit": 8, "thread_id": 81854,
+    "Poznań (ветка)": {"city": "Poznań", "id": -1001716517416, "limit": 8, "thread_id": 81854,
                "interval_hours": 2.5, "silent": True,
                "active_hours": (9, 21)},                                                          # Ветка познань (кнопка анкеты: под каждой карточкой, см. LEAD_EVERY_N_OVERRIDE)
     "Bydgoszcz (ua)": {"id": -1001759834702, "limit": 5, "thread_id": 1427, "lead_button": False,
